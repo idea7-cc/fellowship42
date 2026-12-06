@@ -96,7 +96,9 @@ thing cost every later reader more than the rewrite did.
 - A brief directory note can explain ownership, entry points, and unusual boundaries.
   Add one where code alone leaves a real question; avoid a README for every folder.
 - Record a short decision note for a consequential choice whose rationale would
-  otherwise disappear. Keep commands and project facts in local project instructions.
+  otherwise disappear. Keep the owner's words apart from an agent's reasoning, and
+  update its status when it is built or replaced. Keep commands and project facts
+  in local project instructions.
 
 Where schemas, types and clients describe the same contract, choose one
 authoritative source and infer or generate the rest. Use native framework
