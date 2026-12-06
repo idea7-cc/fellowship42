@@ -8,6 +8,16 @@ the [technology preferences](../preferences/technology.md) when a new choice is
 needed. Keep routine edits routine; plan more explicitly when the change crosses
 boundaries or leaves a consequential decision open.
 
+Before building a new concept or boundary, write one concrete scenario through
+the concepts that own it, and say what you would build by mistake if you copied
+a familiar product or the nearest existing code. Put it in the pull request.
+When the work was delegated, send the scenario to the lead and wait for an
+answer before building any meaning or boundary the brief leaves unsettled; a
+scenario agreed in the brief is enough. Where an answer can be lost midway, as
+in provisioning, payments or retries, the scenario is a table of each state
+against each request and failure, with a table-driven test: one change took
+four review rounds, each finding another undecided transition, until it had one.
+
 Build one useful flow end to end before generalizing. When the change replaces
 something, move its callers and delete the old path. Remove dead or superseded
 code in the area you touch; leave unrelated areas alone.
@@ -28,7 +38,8 @@ smallest fix; commands you ran with PASS or FAIL; what you could not verify.
 ```
 
 A builder's brief also names the files it owns, who owns any shared contract
-it touches, and the checks it may run. Commit the work a delegate must see: a
+it touches, and the checks it may run; for a new concept, it gives the agreed
+scenario or asks for one first. Commit the work a delegate must see: a
 fresh worktree doesn't have your uncommitted edits. Check what comes back
 against the artifact (the diff, the command output), not the summary.
 Remove each worktree once its work is merged or dropped and saved, with
